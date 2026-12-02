@@ -224,7 +224,7 @@ SCT_DA_1/
 ### Ch.Harika
 **Data Analytics Intern @ SkillCraft Technology**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/harika-chintalapudi-085535397/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harika-chintalapudi-085535397/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harikachintalapudi56)
 
 <sub>📌 Task 01 of 04 · Internship period: Dec 2026 · Feedback and suggestions are always welcome!</sub>
