@@ -60,7 +60,7 @@ An interactive Excel dashboard built with **PivotTables, PivotCharts, Slicers an
 
 ## 4. Dashboard Preview
 
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## 5. Key Performance Indicators
 
