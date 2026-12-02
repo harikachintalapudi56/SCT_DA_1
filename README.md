@@ -10,7 +10,7 @@ An interactive Excel dashboard that cleans and analyzes four years of Superstore
 
 ## 🖼️ Dashboard Preview
 
-[![Dashboard Preview](screenshots/Dashboard.png)](screenshots/Dashboard.png)
+[![Dashboard](screenshots/Dashboard.png)](screenshots/Dashboard.png)
 
 ## 🎯 Objective
 
