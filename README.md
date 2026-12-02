@@ -60,25 +60,7 @@ An interactive Excel dashboard built with **PivotTables, PivotCharts, Slicers an
 
 ## 4. Dashboard Preview
 
-![Full Dashboard](screenshots/1_full_dashboard.png)
-
-**Sales trend (Nov–Dec peaks every year)**
-
-![Sales Trend](screenshots/2_sales_trend.png)
-
-**Profit by Sub-Category: PivotTable with Conditional Formatting (green = top performers, red = loss-making)**
-
-![Profit by Sub-Category](screenshots/pivot_subcategory.png)
-
-**Interactive filtering with Slicers (example: Region = West)**
-
-![Slicer View](screenshots/4_slicer_view.png)
-
-**Key insights summary**
-
-![Key Insights](screenshots/5_key_insights.png)
-
----
+![Dashboard](screenshots/Dashboard.png)
 
 ## 5. Key Performance Indicators
 
