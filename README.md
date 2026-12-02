@@ -17,7 +17,6 @@ An interactive Excel dashboard built with **PivotTables, PivotCharts, Slicers an
 8. [How the Dashboard Was Built](#8-how-the-dashboard-was-built)
 9. [Repository Structure](#9-repository-structure)
 10. [Tools Used](#10-tools-used)
-11. [Limitations & Next Steps](#11-limitations--next-steps)
 
 ---
 
@@ -61,6 +60,8 @@ An interactive Excel dashboard built with **PivotTables, PivotCharts, Slicers an
 ## 4. Dashboard Preview
 
 ![Dashboard](Dashboard.png)
+
+---
 
 ## 5. Key Performance Indicators
 
@@ -173,14 +174,10 @@ An interactive Excel dashboard built with **PivotTables, PivotCharts, Slicers an
 
 ## 7. Recommendations
 
-1. **Cap discounts at 20%.** Add an approval step for anything above 20% and block discounts above 40%. Lines discounted 30%+ lost about $135K, while the same sales at 0-20% discount are profitable.
-2. **Fix Tables and Bookcases.** Reprice, cut discount depth, or renegotiate supplier cost. Tables lose $17.7K despite $207K in sales; Bookcases lose $3.5K.
-3. **Review Furniture as a category.** A 2.5% margin on $742K of sales means the category barely pays for itself. Start with Central, where Furniture loses money.
-4. **Investigate loss-making states.** Texas, Ohio, Pennsylvania and Illinois lose about $70.9K together. Check whether local discounting, shipping cost or product mix is responsible.
-5. **Protect and grow high-margin products.** Copiers (37%), Paper (43%), Accessories (25%), Labels (44%) and Envelopes (42%) earn the best margins; give them shelf space and promotion before low-margin lines.
-6. **Review Machines and Chairs.** Combined sales of $518K but only $30K profit (margins of 1.8% and 8.1%).
-7. **Plan around seasonality.** Build stock, staffing and marketing for **September and November–December** (about 43% of yearly sales combined), and run promotions in the weak January–February period instead of discounting during the peak.
-8. **Lift Central region margin (7.9%)** toward the West/East level (13.5–14.9%) by applying the same discount and product-mix rules.
+1. **Cap discounts at 20%.** Add an approval step for anything above 20% and block discounts above 40%. Lines discounted 30%+ lost about $135K, while sales at 0–20% discount are profitable.
+2. **Fix Tables, Bookcases and Furniture.** Reprice, cut discount depth, or renegotiate supplier cost. Tables lose $17.7K despite $207K in sales, and Furniture earns only a 2.5% margin.
+3. **Investigate loss-making states and the Central region.** Texas, Ohio, Pennsylvania and Illinois lose about $70.9K together, and Central has the lowest margin (7.9%). Check local discounting and product mix.
+4. **Focus on high-margin products and seasonal peaks.** Promote Copiers, Paper, Accessories, Labels and Envelopes (25–44% margins), and plan stock and marketing around September and November–December (about 43% of yearly sales).
 
 ---
 
@@ -221,18 +218,6 @@ SCT_DA_1/
 - GitHub (version control and documentation)
 
 ---
-
-## 11. Limitations & Next Steps
-
-- The dataset is a **sample/synthetic retail dataset** (2014–2017), so findings illustrate the method rather than describe a real business today.
-- Profit is analysed per order line; **costs such as shipping, returns and overheads are not included**.
-- Correlation is not causation: high discounts and losses occur together, but a controlled test would be needed to prove cause.
-- **Next steps:** add a customer-level (RFM) view, forecast the 2018 seasonal peak, and rebuild the dashboard in Power BI or Tableau.
-
----
----
-
-<div align="center">
 
 ## 👩‍💻 Author
 
