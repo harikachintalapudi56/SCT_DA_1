@@ -230,5 +230,18 @@ SCT_DA_1/
 - **Next steps:** add a customer-level (RFM) view, forecast the 2018 seasonal peak, and rebuild the dashboard in Power BI or Tableau.
 
 ---
+---
 
-**Author:** *Ch.Harika* · [LinkedIn](https://www.linkedin.com/in/harika-chintalapudi-085535397/) · *SkillCraft Technology, Data Analytics Intern*
+<div align="center">
+
+## 👩‍💻 About the Author
+
+### YOUR NAME
+**Data Analytics Intern @ SkillCraft Technology**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/harika-chintalapudi-085535397/))
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harikachintalapudi56)
+
+<sub>📌 Task 01 of 04 · Internship period: Dec 2026 · Feedback and suggestions are always welcome!</sub>
+
+</div>
