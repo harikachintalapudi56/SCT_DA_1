@@ -9,7 +9,6 @@ Sales Trends over time, with Conditional Formatting to highlight high/low perfor
 
 ## Dashboard Preview
 ![Dashboard](screenshots/1_full_dashboard.png)
-![Profit by Sub-Category](screenshots/pivot_subcategory.png)
 
 ## Dataset
 - Sample Superstore data: 9,994 orders, Jan 2014 – Dec 2017
